@@ -10,6 +10,14 @@ A custom ROM based on LineageOS 24 (Android 17) that looks like a painter's work
 
 Screenshots come from the emulator.
 
+## What it does
+
+- **Angel Studio**, inside Settings: about 85 options for the colors, materials, shapes, type, control centre, status bar, lock screen and home screen. They change the running system, without a restart.
+- **A control centre of its own**, with real blur, its own tile editor and controls that fill with paint.
+- **Paint a photo**: pick one, or share it from any app, and watch it being painted in oil stroke by stroke before hanging it as wallpaper.
+- **Improvise**: a quick settings tile that invents a new look. The previous one is always a tap away.
+- **Calamardo Lisa**, who comments on all of it from the Studio, the home screen widget and the charging animation.
+
 ## Repositories
 
 | Project | Path | Purpose |
