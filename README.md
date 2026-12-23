@@ -18,6 +18,8 @@ Screenshots come from the emulator.
 - **A control centre of its own**, with real blur, its own tile editor and controls that fill with paint.
 - **Paint a photo**: pick one, or share it from any app, and watch it being painted in oil stroke by stroke before hanging it as wallpaper.
 - **Depth on the lock screen**: the clock stands behind La Lisa, or behind whatever you circle with a finger in your own photo.
+- **La Lisa is watching**: a live wallpaper whose eyes follow your finger. Poking them is not appreciated.
+- **Signed prints**: send your look to a friend as a framed picture. Their Angel Studio reads it and offers to wear it.
 - **Improvise**: a quick settings tile that invents a new look. The previous one is always a tap away.
 - **Calamardo Lisa**, who comments on all of it from the Studio, the home screen widget and the charging animation.
 
