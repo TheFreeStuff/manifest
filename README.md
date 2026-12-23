@@ -1,6 +1,6 @@
 # The Angel OS
 
-A custom ROM based on LineageOS 24 (Android 17) with its own visual language: glass surfaces, continuous corners, spring motion and system-wide personalization.
+A custom ROM based on LineageOS 24 (Android 17) that looks like a painter's workshop: pigments instead of a palette, controls painted in oil, real blur behind them, and a grumpy critic called Calamardo Lisa. Nearly everything can be changed from Angel Studio, inside Settings.
 
 **Status:** early alpha. Reference device: Xiaomi Redmi Note 13 4G (`sapphire` / `sapphiren`).
 
@@ -8,9 +8,9 @@ A custom ROM based on LineageOS 24 (Android 17) with its own visual language: gl
 
 | Project | Path | Purpose |
 |---|---|---|
-| [frameworks_angel](https://github.com/TheFreeStuff/frameworks_angel) | `frameworks/angel` | Angel UI: design tokens, glass engine, components |
+| [frameworks_angel](https://github.com/TheFreeStuff/frameworks_angel) | `frameworks/angel` | Angel UI: options, materials, components and the control centre |
 | [packages_apps_AngelStudio](https://github.com/TheFreeStuff/packages_apps_AngelStudio) | `packages/apps/AngelStudio` | Personalization app |
-| [vendor_angel](https://github.com/TheFreeStuff/vendor_angel) | `vendor/angel` | Product configuration, boot animation, tools |
+| [vendor_angel](https://github.com/TheFreeStuff/vendor_angel) | `vendor/angel` | Product configuration, boot animation, wallpapers, fonts, sounds, and the patches to LineageOS |
 
 ## Build
 
@@ -22,6 +22,8 @@ repo sync -c -j8 --no-tags
 vendor/angel/tools/generate-keys.sh   # once; back up ~/.angel-keys and never publish it
 vendor/angel/tools/build.sh sapphire
 ```
+
+`build/envsetup.sh` applies the patches of `vendor/angel/patches` to the LineageOS projects by itself.
 
 The zip is written to `out/target/product/sapphire/`.
 
