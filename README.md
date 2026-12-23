@@ -48,6 +48,7 @@ The zip is written to `out/target/product/sapphire/`.
 
 - `default.xml` and `snippets/lineage.xml` come from [LineageOS/android](https://github.com/LineageOS/android).
 - `snippets/angel.xml` lists The Angel OS projects.
+- `updates/` lists the published builds for the Updater app. It is empty until the first release.
 - `snippets/sapphire.xml` lists the reference device, its kernel and HALs.
 
 ## Credits
