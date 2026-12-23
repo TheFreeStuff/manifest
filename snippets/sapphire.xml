@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Xiaomi Redmi Note 13 4G (sapphire / sapphiren) -->
+
+  <!-- Forks of LineageOS projects with SM6225 support -->
+  <remove-project name="LineageOS/android_packages_apps_Launcher3" />
+  <remove-project name="LineageOS/android_vendor_lineage" />
+  <remove-project name="LineageOS/android_hardware_qcom-caf_common" />
+  <project path="packages/apps/Launcher3" name="sapphire-sm6225/android_packages_apps_Launcher3" revision="refs/heads/lineage-24.0" />
+  <project path="vendor/lineage" name="sapphire-sm6225/android_vendor_lineage" revision="refs/heads/lineage-24.0" />
+  <project path="hardware/qcom-caf/common" name="sapphire-sm6225/android_hardware_qcom-caf_common" revision="refs/heads/lineage-24.0">
+    <!-- add guard for AOSP hardware/qcom dir -->
+    <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
+    <!-- add guards for CAF repositories -->
+    <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450-6.6/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8750/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
+  </project>
+
+  <!-- Device -->
+  <project path="device/xiaomi/sapphire" name="saroj-nokia/device_xiaomi_sapphire" revision="refs/heads/lineage-24.0" />
+  <project path="device/xiaomi/sepolicy" name="sapphire-sm6225/device_xiaomi_sepolicy" revision="refs/heads/16" />
+  <project path="vendor/xiaomi/sapphire" name="saroj-nokia/vendor_xiaomi_sapphire" revision="refs/heads/lineage-24.0" clone-depth="1" />
+  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" revision="refs/heads/lineage-24.0" />
+  <project path="device/xiaomi/miuicamera-sapphire" name="sapphire-sm6225/device_xiaomi_miuicamera-sapphire" revision="refs/heads/lineage-24.0" />
+  <project path="vendor/xiaomi/miuicamera-sapphire" name="sapphire-sm6225/vendor_xiaomi_miuicamera-sapphire" revision="refs/heads/lineage-24.0" clone-depth="1" />
+
+  <!-- Kernel -->
+  <project path="kernel/xiaomi/sapphire" name="saroj-nokia/kernel_xiaomi_sapphire" revision="refs/heads/lineage-23.2" clone-depth="1" />
+  <project path="kernel/xiaomi/sapphire-modules" name="saroj-nokia/kernel_xiaomi_sapphire-modules" revision="refs/heads/lineage-23.2" clone-depth="1" />
+  <project path="kernel/xiaomi/sapphire-devicetrees" name="saroj-nokia/kernel_xiaomi_sapphire-devicetrees" revision="refs/heads/lineage-23.2" />
+
+  <!-- SM6225 HALs -->
+  <project path="device/qcom/sepolicy_vndr/sm6225" name="sapphire-sm6225/device_qcom_sepolicy_vndr" revision="refs/heads/lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/audio/agm" name="sapphire-sm6225/vendor_qcom_opensource_agm" revision="refs/heads/lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/audio/pal" name="sapphire-sm6225/vendor_qcom_opensource_arpal-lx" revision="refs/heads/lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/audio/primary-hal" name="sapphire-sm6225/hardware_qcom_audio" revision="refs/heads/lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" name="sapphire-sm6225/vendor_qcom_opensource_data-ipa-cfg-mgr" revision="refs/heads/lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/dataipa" name="sapphire-sm6225/vendor_qcom_opensource_dataipa" revision="refs/heads/lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/display" name="sapphire-sm6225/hardware_qcom_display" revision="refs/heads/lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/media" name="sapphire-sm6225/hardware_qcom_media" revision="refs/heads/lineage-24.0-caf-sm6225" />
+
+  <!-- Google apps, picked up by the device tree when present -->
+  <project path="vendor/gapps" name="sapphire-sm6225/vendor_gapps" revision="refs/heads/cinnamonbun" clone-depth="1" />
+
+</manifest>

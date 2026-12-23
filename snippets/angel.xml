@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- The Angel OS: what makes this ROM different from LineageOS -->
+  <project path="frameworks/angel" name="TheFreeStuff/frameworks_angel" revision="refs/heads/angel-17" />
+  <project path="packages/apps/AngelStudio" name="TheFreeStuff/packages_apps_AngelStudio" revision="refs/heads/angel-17" />
+  <project path="vendor/angel" name="TheFreeStuff/vendor_angel" revision="refs/heads/angel-17">
+    <!-- vendor/lineage inherits this file when it exists -->
+    <linkfile src="product.mk" dest="vendor/extra/product.mk" />
+  </project>
+
+</manifest>
