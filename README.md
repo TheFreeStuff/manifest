@@ -4,6 +4,12 @@ A custom ROM based on LineageOS 24 (Android 17) that looks like a painter's work
 
 **Status:** early alpha. Reference device: Xiaomi Redmi Note 13 4G (`sapphire` / `sapphiren`).
 
+![The control centre in four of the looks that ship with Angel Studio](images/looks.webp)
+
+![Home screen, app drawer, lock screen and volume slider](images/system.webp)
+
+Screenshots come from the emulator.
+
 ## Repositories
 
 | Project | Path | Purpose |
