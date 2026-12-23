@@ -1,10 +1,10 @@
 # The Angel OS
 
-A custom ROM based on LineageOS 24 (Android 17) that looks like a painter's workshop: pigments instead of a palette, controls painted in oil, real blur behind them, and a grumpy critic called Calamardo Lisa. Nearly everything can be changed from Angel Studio, inside Settings.
+A custom ROM based on LineageOS 24 (Android 17) that looks like a painter's workshop: pigments instead of a palette, controls painted in oil, real blur behind them, and a grumpy critic called Calamardo Lisa. Nearly everything can be changed from UltraTheme, inside Settings.
 
 **Status:** early alpha. Reference device: Xiaomi Redmi Note 13 4G (`sapphire` / `sapphiren`).
 
-![The control centre in four of the looks that ship with Angel Studio](images/looks.webp)
+![The control centre in four of the looks that ship with UltraTheme](images/looks.webp)
 
 ![Home screen, app drawer, lock screen and volume slider](images/system.webp)
 
@@ -14,12 +14,13 @@ Screenshots come from the emulator.
 
 ## What it does
 
-- **Angel Studio**, inside Settings: 84 options for the colors, materials, shapes, type, control centre, status bar, lock screen and home screen. They change the running system, without a restart.
+- **UltraTheme**, inside Settings: 99 options for the colors, materials, shapes, type, control centre, status bar, lock screen and home screen. They change the running system, without a restart.
+- **Two looks to start from**: *Lisa Theme*, painted in oil, and *iOS 27 Theme*, a grid of clear glass with pages, modules that can be resized and controls that stretch.
 - **A control centre of its own**, with real blur, its own tile editor and controls that fill with paint.
 - **Paint a photo**: pick one, or share it from any app, and watch it being painted in oil stroke by stroke before hanging it as wallpaper.
 - **Depth on the lock screen**: the clock stands behind La Lisa, or behind whatever you circle with a finger in your own photo.
 - **La Lisa is watching**: a live wallpaper whose eyes follow your finger. Poking them is not appreciated.
-- **Signed prints**: send your look to a friend as a framed picture. Their Angel Studio reads it and offers to wear it.
+- **Signed prints**: send your look to a friend as a framed picture. Their UltraTheme reads it and offers to wear it.
 - **Improvise**: a quick settings tile that invents a new look. The previous one is always a tap away.
 - **Calamardo Lisa**, who comments on all of it from the Studio, the home screen widget and the charging animation.
 
